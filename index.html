@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - BB OS7 Launcher</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #1e293b;
+      --badge-bg: #f1f5f9;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0f19;
+        --surface: #111827;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #1e293b;
+        --accent: #e2e8f0;
+        --badge-bg: #1e293b;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 2rem 1rem;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2.5rem 2rem;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    h1 {
+      font-size: 1.85rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.75rem;
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.25rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .meta span strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .summary-box {
+      background: var(--badge-bg);
+      border-left: 4px solid var(--accent);
+      padding: 1rem 1.25rem;
+      border-radius: 6px;
+      margin-bottom: 2rem;
+      font-size: 0.96rem;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      font-weight: 650;
+      margin-top: 2rem;
+      margin-bottom: 0.75rem;
+      color: var(--text);
+    }
+
+    p {
+      margin-bottom: 1rem;
+      color: var(--text);
+    }
+
+    ul {
+      margin: 0.5rem 0 1.25rem 1.35rem;
+    }
+
+    li {
+      margin-bottom: 0.65rem;
+    }
+
+    li ul {
+      margin-top: 0.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.85em;
+      background: var(--badge-bg);
+      padding: 0.15em 0.4em;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+    }
+
+    a {
+      color: #2563eb;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      a {
+        color: #60a5fa;
+      }
+    }
+
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 1.5rem 1.25rem;
+      }
+      h1 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Privacy Policy for BB OS7 Launcher</h1>
+      <div class="meta">
+        <span><strong>Effective Date:</strong> November 28, 2026</span>
+        <span><strong>Developer:</strong> Maznuddin Zainuddin (<code>cruzzmz</code>)</span>
+        <span><strong>Contact:</strong> <a href="mailto:cruzzmz@gmail.com">cruzzmz@gmail.com</a></span>
+      </div>
+    </header>
+
+    <section>
+      <h2>1. Overview</h2>
+      <p><strong>BB OS7 Launcher</strong> ("the App") is a home screen replacement utility for Android devices. Your privacy is important. This Privacy Policy explains how the App accesses, processes, and stores information on your device.</p>
+      <div class="summary-box">
+        <strong>In short:</strong> BB OS7 Launcher operates locally on your device. We do <strong>not</strong> collect, transmit, store on external servers, or sell any personal or sensitive user data.
+      </div>
+    </section>
+
+    <section>
+      <h2>2. Information Accessed and How It Is Used</h2>
+      <p>To function as an Android home screen launcher, the App requests specific system permissions strictly for on-device functionality:</p>
+      <ul>
+        <li><strong>Installed Applications (<code>QUERY_ALL_PACKAGES</code>):</strong> The App reads the list of installed applications, app names, and app icons on your device solely so you can view, search, organize, and launch your apps from the home screen and app drawer. This list never leaves your device.</li>
+        <li><strong>App Preferences &amp; Layout Settings:</strong> Customizations you make—such as home screen layouts, dock shortcuts, wallpaper selections, and visual themes—are stored locally in your device's internal app storage.</li>
+        <li><strong>Optional System &amp; Widget Permissions (If Enabled by You):</strong>
+          <ul>
+            <li><strong>Notifications / Notification Listener:</strong> Used only to display unread notification badges on app icons on your home screen. Notification content is processed locally in real time and is never logged or transmitted.</li>
+            <li><strong>Wallpaper &amp; Storage / Media Access:</strong> Used only when you manually select a custom background image or icon pack from your device storage.</li>
+            <li><strong>Calendar / Clock / Battery Status:</strong> Used solely to render on-screen home widgets (such as date, time, upcoming events, or battery indicators) locally on your device.</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. Data Collection, Sharing, and Third-Party Services</h2>
+      <ul>
+        <li><strong>No Personal Data Collection:</strong> We do not require account registration, and we do not collect your name, email address, phone number, location, contacts, or device identifiers.</li>
+        <li><strong>No Data Sharing:</strong> Because no user data is collected or transmitted off your device, no data is shared with or sold to third parties.</li>
+        <li><strong>No Advertising or Analytics SDKs:</strong> The App does not include third-party advertising networks or behavioral tracking SDKs.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Data Security and Retention</h2>
+      <p>All launcher configurations and cached app icons remain strictly within your device's local sandboxed storage. Because we do not operate backend servers for this App, we retain zero user data externally.</p>
+    </section>
+
+    <section>
+      <h2>5. Data Deletion and User Control</h2>
+      <p>You have full control over all data stored by the App on your device:</p>
+      <ul>
+        <li><strong>Reset Settings:</strong> You can clear the App's local configuration at any time via <strong>Android Settings &rarr; Apps &rarr; BB OS7 Launcher &rarr; Storage &amp; cache &rarr; Clear storage</strong>.</li>
+        <li><strong>Uninstall:</strong> Uninstalling BB OS7 Launcher permanently deletes all local preferences and cached data associated with the App.</li>
+        <li><strong>Permissions:</strong> You can revoke any optional permission at any time through your device's system settings.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Children's Privacy</h2>
+      <p>BB OS7 Launcher is a general-utility launcher and is not directed at children under the age of 13. We do not knowingly collect any personal information from children.</p>
+    </section>
+
+    <section>
+      <h2>7. Changes to This Privacy Policy</h2>
+      <p>We may update this Privacy Policy from time to time to reflect app updates or Google Play policy requirements. Any changes will be posted on this page with an updated effective date.</p>
+    </section>
+
+    <section>
+      <h2>8. Contact Us</h2>
+      <p>If you have any questions or concerns about this Privacy Policy or the App's data practices, please contact the developer:</p>
+      <ul>
+        <li><strong>Developer:</strong> Maznuddin Zainuddin</li>
+        <li><strong>Email:</strong> <a href="mailto:cruzzmz@gmail.com">cruzzmz@gmail.com</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      &copy; 2026 Maznuddin Zainuddin. All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>
